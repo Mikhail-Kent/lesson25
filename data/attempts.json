@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "testId": 1,
+    "userId": 1,
+    "score": 85,
+    "status": "graded"
+  },
+  {
+    "id": 2,
+    "testId": 2,
+    "userId": 1,
+    "score": 0,
+    "status": "in_progress"
+  }
+]
